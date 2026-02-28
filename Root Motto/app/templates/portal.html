@@ -1,0 +1,20 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Event Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<div class="container">
+    <h1>Badge Customizer</h1>
+    <p>Enter the motto you want displayed on your symposium badge.</p>
+    
+    {% if error %}
+        <p class="error" style="color: #ff4d4d; background: rgba(255,0,0,0.1); padding: 10px; border-radius: 5px;">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST">
+        <input type="text" name="motto" placeholder="e.g., Code to Innovate" required><br>
+        <button type="submit">Preview & Mint Badge</button>
+    </form>
+    <br>
+    <a href="/dashboard" style="color: #D4AF37; text-decoration: none;">← Back to Dashboard</a>
+</div>

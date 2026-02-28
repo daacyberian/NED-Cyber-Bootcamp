@@ -1,0 +1,13 @@
+Challenge Name : Root moto
+Difficulty : Medium
+Description:
+The University Tech Symposium 2026 is here! The organizers have launched BadgePoint, an official portal for participants to customize their digital event badges. Students can add their favorite 'Motto' to the badge before it is minted. While the developer added security filters, some researchers believe the template engine is a bit too flexible.
+Author: Syed Dawood
+
+
+    
+sudo docker build --no-cache -t ctf_chall .
+sudo docker run -p 5002:5002 ctf_chall
+
+
+

@@ -1,0 +1,15 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Event Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<div class="container">
+    <h1 style="color: #D4AF37;">Registration Confirmed!</h1>
+    <p>Welcome, {{ name }}. Your identity has been verified.</p>
+    <div style="margin: 30px 0; padding: 25px; border: 1px solid #444; border-radius: 10px;">
+        <h3>Badge Generation</h3>
+        <p>Customize your symposium badge with a personal motto.</p>
+        <a href="/generate"><button>Go to Badge Generator</button></a>
+    </div>
+    <a href="/" style="color: #888; text-decoration: none; font-size: 0.8em;">Not you? Reset Registration</a>
+</div>

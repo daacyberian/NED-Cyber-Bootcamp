@@ -1,0 +1,15 @@
+Challenge Name : Ping Me Maybe
+Difficulty : Easy
+Description :
+The university IT team has created a simple web-based ping tool
+to check whether a host is reachable or not.
+The tool seems to run system commands in the background.
+Some characters are blocked to make it "secure", but is it really?
+Author : Syed Dawood
+
+
+
+sudo docker build --no-cache -t ctf_chall .
+sudo docker run -p 5000:5000 ctf_chall
+
+

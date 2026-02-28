@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Network Diagnostic Tool</title>
+</head>
+<body>
+<div class="container">
+    <div class="terminal-header">root@university-server:~# diagnostic-tool</div>
+    <h1>Ping Utility v1.0</h1>
+    <p>Enter IP/Domain to test connectivity:</p>
+
+    <form method="POST">
+        <span>$ ping -c 4 </span>
+        <input type="text" name="host" placeholder="8.8.8.8" autofocus>
+        <button type="submit">Execute</button>
+    </form>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    {% if output %}
+        <div class="output-box">
+{{ output }}
+        </div>
+    {% endif %}
+</div>
+</body>
+</html>
